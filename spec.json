@@ -1,0 +1,15 @@
+{
+  "brand": "Seedance 3.0 AI",
+  "official_url": "https://seedance3-ai.pro/",
+  "pricing_url": "https://seedance3-ai.pro/pricing",
+  "pricing_model": "Freemium",
+  "content_tier": "sfw",
+  "capabilities": [
+    "1080p AI video with native audio on Seedance 2.0, Kling 3.0, and Wan 2.7",
+    "Image-to-video and text-to-video prompt templates",
+    "Live Seedance 3.0 release tracker and model comparisons",
+    "Free browser frame extractor and GIF tools"
+  ],
+  "document_type": "official_pr_release",
+  "updated_at": "2026-12-06T01:19:29Z"
+}
